@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Building2, ChevronDown, MapPin, Menu, MessageSquare, Moon, Search, Sun, X } from "lucide-react";
 import CitizenSubmissionForm from "@/components/portal/citizen-submission-form";
 import SubmissionTracker from "@/components/portal/submission-tracker";
+import BackToTop from "@/components/portal/back-to-top";
 import { safeImageSrc } from "@/lib/image-helper";
 import { categories, news as defaultNews, events as defaultEvents, faqs as defaultFaqs, impactStats as defaultImpactStats, testimonials as defaultTestimonials, type Project } from "@/lib/portal-data";
 
@@ -226,6 +227,7 @@ export default function ConstituencyPortal() {
       </main>
       <footer className="tracker-footer"><div className="tracker-container tracker-footer-inner"><div><strong>TARKWA NSUAEM</strong><p>Constituency Project Tracker</p></div><nav aria-label="Footer navigation">{links.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}<Link href="/admin">Admin</Link></nav><p>Office of Hon. Issah Salifu Taylor</p></div></footer>
       <a href="#have-your-say" className="tracker-contact-float" aria-label="Send a complaint, request or suggestion"><MessageSquare size={20} /></a>
+      <BackToTop />
     </div>
   );
 }

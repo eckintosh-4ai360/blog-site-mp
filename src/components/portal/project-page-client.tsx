@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Building2, MapPin } from "lucide-react";
 import BeforeAfterSlider from "@/components/portal/before-after-slider";
+import BackToTop from "@/components/portal/back-to-top";
 import { safeImageSrc } from "@/lib/image-helper";
 import type { Project } from "@/lib/portal-data";
 
@@ -34,5 +35,6 @@ export default function ProjectPageClient({ initialProject, slug }: { initialPro
       <aside><div className="tracker-detail-aside"><h2>Project details</h2><dl>{details.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>{project.map && Number.isFinite(project.map.lat) && Number.isFinite(project.map.lng) && <a href={`https://maps.google.com/?q=${project.map.lat},${project.map.lng}`} target="_blank" rel="noreferrer" className="tracker-text-link mt-5"><MapPin size={15} /> View project location <ArrowRight size={14} /></a>}</div>{project.updates?.length > 0 && <div className="tracker-detail-aside mt-5"><h2>Latest updates</h2>{project.updates.map((update, index) => <div className="tracker-detail-update" key={index}><span>{update.date}</span><p>{update.text}</p></div>)}</div>}</aside></section>
       <section className="tracker-complaints"><div className="tracker-container tracker-complaints-inner"><div><p className="tracker-eyebrow light">YOUR COMMUNITY, YOUR VOICE</p><h2>Have a concern or an idea?</h2><p>Share it with the constituency office.</p></div><Link href="/#have-your-say" className="tracker-button tracker-button-light">Get in touch <ArrowRight size={16} /></Link></div></section>
     </main><footer className="tracker-footer"><div className="tracker-container tracker-footer-inner"><div><strong>TARKWA NSUAEM</strong><p>Constituency Project Tracker</p></div><Link href="/#projects">Back to all projects</Link><p>Office of Hon. Issah Salifu Taylor</p></div></footer>
+    <BackToTop />
   </div>;
 }

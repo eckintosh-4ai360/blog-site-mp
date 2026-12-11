@@ -25,13 +25,13 @@ import type { Project } from "@/lib/portal-data";
 // ── Status badge ──────────────────────────────────────────────────────────
 function statusClass(status: string) {
   const map: Record<string, string> = {
-    Completed: "bg-emerald-500/12 text-emerald-700 border-emerald-500/24",
-    Ongoing: "bg-blue-500/12 text-blue-700 border-blue-500/24",
-    Planned: "bg-amber-500/14 text-amber-700 border-amber-500/28",
-    "On Hold": "bg-red-500/12 text-red-700 border-red-500/24",
-    Archived: "bg-slate-500/14 text-slate-600 border-slate-500/26",
+    Completed: "bg-emerald-500/12 text-emerald-700 border-emerald-500/24 dark:text-emerald-300",
+    Ongoing: "bg-green-700/12 text-green-800 border-green-700/24 dark:text-green-300",
+    Planned: "bg-lime-700/14 text-lime-800 border-lime-700/28 dark:text-lime-300",
+    "On Hold": "bg-red-500/12 text-red-700 border-red-500/24 dark:text-red-300",
+    Archived: "bg-neutral-500/14 text-neutral-600 border-neutral-500/26 dark:text-neutral-300",
   };
-  return map[status] ?? "bg-slate-100 text-slate-600";
+  return map[status] ?? "bg-neutral-100 text-neutral-600";
 }
 
 // ── Stat card ─────────────────────────────────────────────────────────────
@@ -197,10 +197,10 @@ function DashboardInner() {
 
       {/* Stat Cards */}
       <div className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <StatCard label="Total Projects" value={total} icon={FolderOpen} color="bg-blue-500/12 text-blue-600" />
-        <StatCard label="Completed" value={completed} icon={CheckCircle2} color="bg-emerald-500/12 text-emerald-600" />
-        <StatCard label="Ongoing" value={ongoing} icon={Clock} color="bg-amber-500/12 text-amber-600" />
-        <StatCard label="Planned" value={planned} icon={Calendar} color="bg-purple-500/12 text-purple-600" />
+        <StatCard label="Total Projects" value={total} icon={FolderOpen} color="bg-green-700/12 text-green-700 dark:text-green-300" />
+        <StatCard label="Completed" value={completed} icon={CheckCircle2} color="bg-emerald-500/12 text-emerald-700 dark:text-emerald-300" />
+        <StatCard label="Ongoing" value={ongoing} icon={Clock} color="bg-lime-700/12 text-lime-700 dark:text-lime-300" />
+        <StatCard label="Planned" value={planned} icon={Calendar} color="bg-green-900/12 text-green-900 dark:text-green-200" />
       </div>
 
       {/* Tab Bar */}

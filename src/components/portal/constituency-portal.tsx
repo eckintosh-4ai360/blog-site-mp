@@ -137,11 +137,11 @@ export default function ConstituencyPortal() {
           <Image src="/bg_sheik.jpg" alt="The Member of Parliament with community members" fill priority sizes="100vw" className="object-cover" />
           <div className="tracker-hero-content">
             <p className="tracker-eyebrow light">TARKWA NSUAEM CONSTITUENCY</p>
-            <h1>Building a better constituency, together.</h1>
+            <h1>Building a New Era of Hope</h1>
             <p>Follow the projects and progress shaping our communities.</p>
             <div className="tracker-hero-actions">
               <button type="button" onClick={() => showProjects("Completed")} className="tracker-button tracker-button-light">Completed Projects</button>
-              <button type="button" onClick={() => showProjects()} className="tracker-button tracker-button-blue">All Projects <ArrowRight size={16} /></button>
+              <button type="button" onClick={() => showProjects()} className="tracker-button tracker-button-green">All Projects <ArrowRight size={16} /></button>
             </div>
           </div>
         </section>

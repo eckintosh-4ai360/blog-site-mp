@@ -42,14 +42,14 @@ export default function AdminLoginPage() {
       className="relative flex min-h-screen items-center justify-center overflow-hidden p-4"
       style={{
         background:
-          "linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #14532d 100%)",
+          "linear-gradient(135deg, #0c1510 0%, #104b29 50%, #14532d 100%)",
       }}
     >
       {/* Ambient blobs */}
       <div
         aria-hidden
         className="pointer-events-none absolute -top-32 -left-32 h-[520px] w-[520px] rounded-full opacity-20"
-        style={{ background: "radial-gradient(circle, #3b82f6, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #178343, transparent 70%)" }}
       />
       <div
         aria-hidden
@@ -60,14 +60,14 @@ export default function AdminLoginPage() {
       {/* Card */}
       <div
         className="relative w-full max-w-md rounded-3xl border border-white/15 p-10 shadow-2xl backdrop-blur-2xl"
-        style={{ background: "rgba(15, 23, 42, 0.82)" }}
+        style={{ background: "rgba(12, 21, 16, 0.88)" }}
       >
         {/* Logo */}
         <div className="mb-8 flex flex-col items-center gap-4">
           <div
             className="grid size-16 place-items-center rounded-2xl shadow-xl"
             style={{
-              background: "linear-gradient(135deg, #1e40af, #16a34a)",
+              background: "linear-gradient(135deg, #126633, #187a3b)",
             }}
           >
             <Shield size={30} className="text-white" />
@@ -94,7 +94,7 @@ export default function AdminLoginPage() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full rounded-xl border border-white/15 bg-white/8 px-4 py-3.5 text-sm font-semibold text-white placeholder:text-white/30 focus:border-blue-400/60 focus:outline-none focus:ring-2 focus:ring-blue-400/20 transition"
+              className="w-full rounded-xl border border-white/15 bg-white/8 px-4 py-3.5 text-sm font-semibold text-white placeholder:text-white/30 focus:border-green-400/60 focus:outline-none focus:ring-2 focus:ring-green-400/20 transition"
             />
           </div>
 
@@ -112,13 +112,13 @@ export default function AdminLoginPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••••••"
-                className="w-full rounded-xl border border-white/15 bg-white/8 px-4 py-3.5 pr-12 text-sm font-semibold text-white placeholder:text-white/30 focus:border-blue-400/60 focus:outline-none focus:ring-2 focus:ring-blue-400/20 transition"
+                className="w-full rounded-xl border border-white/15 bg-white/8 px-4 py-3.5 pr-12 text-sm font-semibold text-white placeholder:text-white/30 focus:border-green-400/60 focus:outline-none focus:ring-2 focus:ring-green-400/20 transition"
               />
               <button
                 type="button"
                 tabIndex={-1}
                 onClick={() => setShowPw((v) => !v)}
-                className="absolute right-2 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-lg text-white/70 transition hover:bg-white/10 hover:text-white focus:outline-none focus:ring-2 focus:ring-blue-400/40"
+                className="absolute right-2 top-1/2 grid size-9 -translate-y-1/2 place-items-center rounded-lg text-white/70 transition hover:bg-white/10 hover:text-white focus:outline-none focus:ring-2 focus:ring-green-400/40"
                 aria-label={showPw ? "Hide password" : "Show password"}
                 aria-pressed={showPw}
                 title={showPw ? "Hide password" : "Show password"}
@@ -144,8 +144,8 @@ export default function AdminLoginPage() {
             className="flex w-full items-center justify-center gap-3 rounded-xl py-4 text-sm font-black text-white shadow-lg transition hover:opacity-90 disabled:opacity-60"
             style={{
               background: loading
-                ? "rgba(30,64,175,0.5)"
-                : "linear-gradient(135deg, #1e40af, #16a34a)",
+                ? "rgba(18,102,51,0.5)"
+                : "linear-gradient(135deg, #126633, #187a3b)",
             }}
           >
             {loading ? (

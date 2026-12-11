@@ -36,7 +36,7 @@ export default function BeforeAfterSlider({
         />
       </div>
       <div className="comparison-handle" style={{ left: `${value}%` }} />
-      <div className="absolute inset-x-4 bottom-4 flex items-center gap-4 rounded-lg bg-slate-950/70 p-4 text-white backdrop-blur">
+      <div className="absolute inset-x-4 bottom-4 flex items-center gap-4 rounded-lg bg-black/70 p-4 text-white backdrop-blur">
         <span className="text-xs font-black uppercase tracking-[0.16em]">
           Before
         </span>
